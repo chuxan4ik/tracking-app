@@ -63,5 +63,3 @@ pub async fn create_delivery(pool: &State<DbPool>, new_delivery: Json<NewDeliver
 
     Ok(Created::new(format!("/api/deliveries/{}", delivery.id)).body(Json(delivery)))
 }
-
-// Аналогично реализуйте остальные обработчики: get_delivery, update_status, delete_delivery, get_history

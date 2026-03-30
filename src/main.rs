@@ -19,7 +19,7 @@ async fn rocket() -> _ {
         .mount("/", routes![
             handlers::list_deliveries,
             handlers::create_delivery,
-            // добавьте остальные маршруты
+        
         ])
         .attach(Template::fairing())
 }
